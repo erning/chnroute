@@ -3,21 +3,21 @@
   "generator": "chnroute",
   "source": {
     "repository": "gaoyifan/china-operator-ip",
-    "commit": "63510e44d2f60f35202783282a9d643c92ad99b6"
+    "commit": "b67c53bcbd7baf5677aadebe917501afa22e0ff1"
   },
   "files": {
     "china-mobile.txt": {
-      "sha256": "e4b2366df2696ed76d062ae11f107ef0dd9b8b906ed5809f9ef06a4fec93b44d",
-      "bytes": 16861,
-      "prefixes": 1065,
+      "sha256": "3a09b878194611397d3a2095f4c6441188962c88677840a8fc7d7687c594ea79",
+      "bytes": 16765,
+      "prefixes": 1059,
       "address_family": [
         4
       ]
     },
     "china-mobile46.txt": {
-      "sha256": "49c2048487e237b3fab29b1ebaec2d3b0f56b2ff3217da47f081ec4130aa69f8",
-      "bytes": 19692,
-      "prefixes": 1222,
+      "sha256": "5f0bbab771017595692b5fe51b9df2be0649cfcf5ce9de29dad388e63f8c307b",
+      "bytes": 19596,
+      "prefixes": 1216,
       "address_family": [
         4,
         6
@@ -57,17 +57,17 @@
       ]
     },
     "china-telecom.txt": {
-      "sha256": "4b05cb321eb1e28f684a2b928fe94f80f4fbf6f98b28ed652909f2853b8ec586",
-      "bytes": 43965,
-      "prefixes": 2802,
+      "sha256": "80cce3584eb60cd3af078a45914da59701c1fd59d8e212b1af4642975e076343",
+      "bytes": 43989,
+      "prefixes": 2804,
       "address_family": [
         4
       ]
     },
     "china-telecom46.txt": {
-      "sha256": "a2d0f5b6757f9fbcdabfe4ef516b552d324e632a62d9b1c438361c80419c4b63",
-      "bytes": 51391,
-      "prefixes": 3207,
+      "sha256": "9676be3feefa4cc0c09db8ba3e898fb67cdc76f248a5f89fe977b849c02bd278",
+      "bytes": 51415,
+      "prefixes": 3209,
       "address_family": [
         4,
         6
@@ -82,26 +82,26 @@
       ]
     },
     "china-unicom.txt": {
-      "sha256": "705bcc75b77b0517547272f0fed475ef48163e33024014177ad50a0c2d9b6adc",
-      "bytes": 27889,
-      "prefixes": 1771,
+      "sha256": "207ec2370b0814611a5be98db03d540c3d3a6f48a7a09f04c8567aa3e0e6a466",
+      "bytes": 27860,
+      "prefixes": 1769,
       "address_family": [
         4
       ]
     },
     "china-unicom46.txt": {
-      "sha256": "7e22571f5ec27556c2a484b5dd72b23b4d32b8777482f27615a150426ea48707",
-      "bytes": 40408,
-      "prefixes": 2469,
+      "sha256": "404dcdcbd4d10664275beaea36187ea281f933921d1bdfe05ecab04c91112c9b",
+      "bytes": 40717,
+      "prefixes": 2484,
       "address_family": [
         4,
         6
       ]
     },
     "china-unicom6.txt": {
-      "sha256": "c9b1cdccb35214d30c166c9f8aa988e7aeed1ca7337edd1c2936f5210986a2ab",
-      "bytes": 12519,
-      "prefixes": 698,
+      "sha256": "0daa6c56974bfbb21c2f6ba5d501db7feaedf05a0d322d291ef3ceb9fab624c0",
+      "bytes": 12857,
+      "prefixes": 715,
       "address_family": [
         6
       ]
@@ -115,18 +115,18 @@
       ]
     },
     "chnroute46.txt": {
-      "sha256": "d12e10fd8fb9d85a1044f50439986bb678ebe79045f1df9324a26fb5540d93ad",
-      "bytes": 86724,
-      "prefixes": 5402,
+      "sha256": "b84b29aeae787815d7c046f1a5e76b1e55739c2b28ad01da41b78904d74e921e",
+      "bytes": 87062,
+      "prefixes": 5419,
       "address_family": [
         4,
         6
       ]
     },
     "chnroute6.txt": {
-      "sha256": "768deb83e8c469cbb1787a80b7b60c8e26af62627b8b46156a0e9ad355808c9c",
-      "bytes": 22424,
-      "prefixes": 1269,
+      "sha256": "e70068334e0610262871c5d18f1d14cc565115282c2fda4b1d00824e7a3a98cd",
+      "bytes": 22762,
+      "prefixes": 1286,
       "address_family": [
         6
       ]
@@ -140,7 +140,7 @@
       ]
     },
     "non-chnroute46.txt": {
-      "sha256": "fa1a275ef8eb203b6f55ab4aefc2339f76580e2d030fefd51071c090adf77b59",
+      "sha256": "8d5133d87f17f64c47478164c19348a59c7e9e51aa6e5f1e50a3ec447f1f9870",
       "bytes": 271271,
       "prefixes": 16674,
       "address_family": [
@@ -149,7 +149,7 @@
       ]
     },
     "non-chnroute6.txt": {
-      "sha256": "720cdb95e6466aae859e741dd829228c3af7d558163b4dd5394d8896524e17c0",
+      "sha256": "87d30ddc3580643736428a2956d221e3f019d95f74cf531f2bd38dc5b7d4264f",
       "bytes": 124226,
       "prefixes": 7145,
       "address_family": [
