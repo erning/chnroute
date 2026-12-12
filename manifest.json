@@ -3,21 +3,21 @@
   "generator": "chnroute",
   "source": {
     "repository": "gaoyifan/china-operator-ip",
-    "commit": "f6279398e9b182eea2efb924386e0451f73b4d26"
+    "commit": "c41a3ccb3b44fba1a0550d6a9e1120849d10c4f0"
   },
   "files": {
     "china-mobile.txt": {
-      "sha256": "e961175cada9ca9ddd4cfc6a139b4099ac4a8abe4547c76a37eafd4aabf5f2cf",
-      "bytes": 15635,
-      "prefixes": 987,
+      "sha256": "ae6383278ae1231fa616d42dc22088a39141215104cade13ec59ebcfcd8485b0",
+      "bytes": 15700,
+      "prefixes": 991,
       "address_family": [
         4
       ]
     },
     "china-mobile46.txt": {
-      "sha256": "7caf120f5b87ad94e17a783cf93a24b398e0f0957e09ea915780530c78eede94",
-      "bytes": 18483,
-      "prefixes": 1145,
+      "sha256": "2bbbb7f919a4c1d7e011cbe94a6fea89278b9956947f21c70e6fa780390f86b2",
+      "bytes": 18548,
+      "prefixes": 1149,
       "address_family": [
         4,
         6
@@ -40,59 +40,59 @@
       ]
     },
     "china-other46.txt": {
-      "sha256": "e94f3d75b67049b82ae6a2e42097dac350d02ab7af79d11fee35c3b189ad0c80",
-      "bytes": 4780,
-      "prefixes": 301,
+      "sha256": "8b6d928b40be24b8d4c1a0e601cfbc00ade2f59c14087bb7850e890f444bbe78",
+      "bytes": 4761,
+      "prefixes": 300,
       "address_family": [
         4,
         6
       ]
     },
     "china-other6.txt": {
-      "sha256": "2aeaeb371d386c586423ff27c0ea99bc9d1a423dec96fd6f6cb7f34907def381",
-      "bytes": 2318,
-      "prefixes": 139,
+      "sha256": "3dfe6042e692f5698a27dab3460d671ea61ef4fbf577125066a7802e235d6b1c",
+      "bytes": 2299,
+      "prefixes": 138,
       "address_family": [
         6
       ]
     },
     "china-telecom.txt": {
-      "sha256": "d732d88a41f5c9aec3bc572582a13467db9ba0450f321de3d63413664139f0d6",
-      "bytes": 40556,
-      "prefixes": 2588,
+      "sha256": "2f4781a12e5d66412d2ea5a3a3dae14e229ff20a6d46a74b713c245cdfb6ae19",
+      "bytes": 40509,
+      "prefixes": 2585,
       "address_family": [
         4
       ]
     },
     "china-telecom46.txt": {
-      "sha256": "4e8939e635efb3760f65e9d81e013f170eb70751a0bc3c0a200540ec660b7318",
-      "bytes": 48396,
-      "prefixes": 3017,
+      "sha256": "63d7b029ce157653f94c0c36e3158780faefb8938c4d47dc19d442e542b06e93",
+      "bytes": 48353,
+      "prefixes": 3014,
       "address_family": [
         4,
         6
       ]
     },
     "china-telecom6.txt": {
-      "sha256": "55df79c83e9cb0baabb8596c54d7dd75628f0fa21a77dd102f4fa22c3b6e191d",
-      "bytes": 7840,
+      "sha256": "5c334241eb5af887c82b41c2186edefc653d0fd8fc45006e2b4831463f232be5",
+      "bytes": 7844,
       "prefixes": 429,
       "address_family": [
         6
       ]
     },
     "china-unicom.txt": {
-      "sha256": "df8d042c5d7884c5ecbe7e5b742316a4c1d2a4013063a0eeda1e4b2a6ccd4dff",
-      "bytes": 28958,
-      "prefixes": 1838,
+      "sha256": "c5a4cc56310e69f3c4383f7ce4ae27d36cb3de0550cc85fb1f7de39c71fc8112",
+      "bytes": 28925,
+      "prefixes": 1836,
       "address_family": [
         4
       ]
     },
     "china-unicom46.txt": {
-      "sha256": "cd4e0071b0237b043a23ea6744bc5fb63de90549c727fa733b493b8dbc2b425a",
-      "bytes": 41866,
-      "prefixes": 2556,
+      "sha256": "b0b4fc473121a9c1c61da50e4e291760749ef9bfbdefa030aefa18311316871c",
+      "bytes": 41833,
+      "prefixes": 2554,
       "address_family": [
         4,
         6
@@ -107,51 +107,51 @@
       ]
     },
     "chnroute.txt": {
-      "sha256": "d8fdca86c72855d3c054011166bd3ac17236c46b3417dea5223f2bd70edbbe9b",
-      "bytes": 64397,
-      "prefixes": 4139,
+      "sha256": "cb083dfb203e3ab35f7edd571b1c971acd686b14346881b74cef104501fa3762",
+      "bytes": 64413,
+      "prefixes": 4140,
       "address_family": [
         4
       ]
     },
     "chnroute46.txt": {
-      "sha256": "d8f00db886ef354c12234ff97bd68ae05367ec8afeac6e9979255f957900e10a",
-      "bytes": 87256,
-      "prefixes": 5431,
+      "sha256": "acd0dad49ee05136c5329fd6c4226ba122836d135e52d6450e0887075fede8aa",
+      "bytes": 87236,
+      "prefixes": 5430,
       "address_family": [
         4,
         6
       ]
     },
     "chnroute6.txt": {
-      "sha256": "39d209262e176faf623c97069c0f98eb03650e793c7c649c335966a98b309a62",
-      "bytes": 22859,
-      "prefixes": 1292,
+      "sha256": "4162ee82cf91bc1bcbf8285d9350ee79c017da257cc9cf59e8da38ca87c74657",
+      "bytes": 22823,
+      "prefixes": 1290,
       "address_family": [
         6
       ]
     },
     "non-chnroute.txt": {
-      "sha256": "8087a16e8bbbf313047b91ace712b5f57f3e4415a2c649f29636e12138bd6e34",
-      "bytes": 146315,
-      "prefixes": 9478,
+      "sha256": "daa8a6b2681595406c5dea9d30fb8100baf62f2092a6b6dec6c1a8dff557d39b",
+      "bytes": 146345,
+      "prefixes": 9480,
       "address_family": [
         4
       ]
     },
     "non-chnroute46.txt": {
-      "sha256": "434be035154d8c37b3edbf58e7dd7f7bb5ffb1169d31d0e797375d93adad6e1c",
-      "bytes": 271234,
-      "prefixes": 16660,
+      "sha256": "b71b8602e809bd584227a1fbb6df675c777b5acaf934cf6e70ff241a96384fff",
+      "bytes": 271131,
+      "prefixes": 16655,
       "address_family": [
         4,
         6
       ]
     },
     "non-chnroute6.txt": {
-      "sha256": "9afce55be43cad91bc35174c7a0b2567f6c71027ad7297c0a181027ccc93905b",
-      "bytes": 124919,
-      "prefixes": 7182,
+      "sha256": "4343054fe6914eb09037cbee26dea80ce81e19a41c6deb9ae562b5f475e95c49",
+      "bytes": 124786,
+      "prefixes": 7175,
       "address_family": [
         6
       ]
