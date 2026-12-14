@@ -3,7 +3,7 @@
   "generator": "chnroute",
   "source": {
     "repository": "gaoyifan/china-operator-ip",
-    "commit": "37cb5af80d33d9b354d317a3c8c2d4bcfd794533"
+    "commit": "de6811b5b105f8f6eb2f995e15b0c5b7dc1e58f5"
   },
   "files": {
     "china-mobile.txt": {
@@ -32,26 +32,26 @@
       ]
     },
     "china-other.txt": {
-      "sha256": "7fdaff86643a4897484f37f4a9bbd260bac5632c3013ba4849c4bb314089bec4",
-      "bytes": 2462,
-      "prefixes": 162,
+      "sha256": "bc54d8377315a453547186458bef268ae01ddf17e87ef99c66599ab4f30f9626",
+      "bytes": 2494,
+      "prefixes": 164,
       "address_family": [
         4
       ]
     },
     "china-other46.txt": {
-      "sha256": "8b6d928b40be24b8d4c1a0e601cfbc00ade2f59c14087bb7850e890f444bbe78",
-      "bytes": 4761,
-      "prefixes": 300,
+      "sha256": "f5ad07b102b7d8bf9bbd4bd916d61e9e49c55d112872589e5d1998f7522420c8",
+      "bytes": 4808,
+      "prefixes": 303,
       "address_family": [
         4,
         6
       ]
     },
     "china-other6.txt": {
-      "sha256": "3dfe6042e692f5698a27dab3460d671ea61ef4fbf577125066a7802e235d6b1c",
-      "bytes": 2299,
-      "prefixes": 138,
+      "sha256": "47a0637b27625ef33e1cb808d769b5f42521161003e6dfbe093ac70ce25bf702",
+      "bytes": 2314,
+      "prefixes": 139,
       "address_family": [
         6
       ]
